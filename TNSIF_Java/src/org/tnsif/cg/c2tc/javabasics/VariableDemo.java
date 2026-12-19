@@ -5,11 +5,11 @@ public class VariableDemo {
 	 
 	 void print()
 	 {
-		 String msg="Thank you for shopping"; //local var
-		 System.out.println("Message");
+		String message = "Thank you for shopping"; //local var
+		 System.out.println(message);
 	 }
 	
-	static String message="Welcome to Capgemini coding center"; //static var
+	static String message=("Welcome to Capgemini coding center"); //static var
 	
 
 	public static void main(String[] args) {
