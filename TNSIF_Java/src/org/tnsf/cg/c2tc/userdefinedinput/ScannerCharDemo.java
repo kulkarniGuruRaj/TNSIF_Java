@@ -1,0 +1,17 @@
+package org.tnsf.cg.c2tc.userdefinedinput;
+import java.util.Scanner;
+
+public class ScannerCharDemo {
+
+	public static void main(String[] args) {
+		
+		Scanner input = new Scanner(System.in);
+		System.out.println("Enter The String");
+	
+        char ch = input.next().charAt(0);
+      
+        System.out.println("The first Character of String is :- "+ch);
+        input.close();
+	}
+
+}
