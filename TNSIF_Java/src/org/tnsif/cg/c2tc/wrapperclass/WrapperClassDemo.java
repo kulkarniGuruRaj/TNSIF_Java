@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2tc.wrappeerclass;
+package org.tnsif.cg.c2tc.wrapperclass;
 
 public class WrapperClassDemo {
     public static void main(String[] args) {

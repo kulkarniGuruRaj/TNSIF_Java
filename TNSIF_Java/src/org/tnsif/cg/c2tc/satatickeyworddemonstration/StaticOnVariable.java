@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2tc.atatickeyworddemonstration;
+package org.tnsif.cg.c2tc.satatickeyworddemonstration;
 
 //College Admission
 class Student
