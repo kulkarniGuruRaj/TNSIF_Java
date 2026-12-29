@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2tc.postgresql;
+package org.tnsif.cg.c2tc.jdbc;
 
 import java.sql.Connection;//Represents a connection to the database.
 import java.sql.DriverManager;//Manages JDBC drivers and establishes connections.
@@ -9,7 +9,7 @@ public class PostgresJDBC { // This class contains the main method and the logic
 	public static void main(String[] args) {
 //jdbcUrl: The URL for connecting to PostgreSQL (using the JDBC PostgreSQL driver).
 		//localhost refers to the local machine, 5432 is the default port for PostgreSQL, and postgres is the database name.
-		    String jdbcUrl = "jdbc:postgresql://localhost:5432/postgres";
+		   String jdbcUrl = "jdbc:postgresql://localhost:5432/postgres";
 	        String username = "postgres";//The PostgreSQL username, in this case, postgres
 	        String password = "0000";//The password for the PostgreSQL user (root in this case).
 

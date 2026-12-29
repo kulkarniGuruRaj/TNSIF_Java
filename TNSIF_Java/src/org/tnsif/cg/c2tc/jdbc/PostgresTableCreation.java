@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2tc.postgresql;
+package org.tnsif.cg.c2tc.jdbc;
 
 import java.sql.*;
 

@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2tc.postgresql;
+package org.tnsif.cg.c2tc.jdbc;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -12,7 +12,7 @@ public class PostgresInsertion {
 	         Class.forName("org.postgresql.Driver");
 	         c = DriverManager
 	            .getConnection("jdbc:postgresql://localhost:5432/postgres",
-	            "postgres", "root");
+	            "postgres", "0000");
 	         c.setAutoCommit(false);//This line tells the database not to automatically save the changes after every operation.
 	         //Wait until I’m done, and then I’ll tell you when to send it.
 	         System.out.println("Opened database successfully");

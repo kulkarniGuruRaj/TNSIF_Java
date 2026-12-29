@@ -1,11 +1,9 @@
-package org.tnsf.cg.c2tc.userdefinedinput;
+package org.tnsif.cg.c2tc.userdefinedinput;
 import java.util.Scanner;
-public class ScannerAllTheMethods {
-
-	private static Scanner scan;
+public class ScannerAllTheMethodsDemo {
 
 	public static void main(String[] args) {
-		scan = new Scanner(System.in);
+		Scanner scan =new Scanner(System.in);
 		System.out.println("Enter your name");
 		     String name =scan.nextLine();
 		     
@@ -50,6 +48,8 @@ public class ScannerAllTheMethods {
 			System.out.println("Reading time :"+readingTime);
 			System.out.println("cgpa  :"+cgpa);
 			System.out.println("Siblings :"+noofsib);
+	
+	scan.close();
 	}
+	
 }
-

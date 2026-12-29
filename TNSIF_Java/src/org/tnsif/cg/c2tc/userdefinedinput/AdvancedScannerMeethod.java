@@ -1,4 +1,4 @@
-package org.tnsf.cg.c2tc.userdefinedinput;
+package org.tnsif.cg.c2tc.userdefinedinput;
 import java.util.Scanner;
 public class AdvancedScannerMeethod {
 
